@@ -1,0 +1,10 @@
+# Xcode
+DerivedData/
+build/
+
+# User settings
+*.xcuserstate
+
+
+# macOS
+.DS_Store
